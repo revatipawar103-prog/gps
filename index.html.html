@@ -1,0 +1,157 @@
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body{
+            
+            background-image: url('m1.');
+            background-size: cover;
+            font-family: arial;
+    
+        }
+
+.container{
+    padding: 25px;
+    margin:auto;
+    margin-top: 40px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 7px 7px 10px;
+    background: silver;
+    color: white;
+}
+
+h2{
+    text-align: center;
+    font-size: 30px;
+}
+
+
+label{
+    font-weight:bold ;
+}
+
+ input, select{
+            width:100%;
+            padding:6px;
+            margin-top:5px;
+            margin-bottom:10px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width:auto;
+            margin-right:5px;
+        }
+
+        .buttons{
+            display:flex;
+            justify-content:space-between;
+        }
+
+        input[type="submit"],
+        input[type="reset"]{
+            width:48%;
+            padding:8px;
+        }
+
+        hr{
+            border:1px solid #ccc;
+        }
+
+        #msg{
+            color:lightgreen;
+            text-align:center;
+            font-weight:bold;
+            margin-top:10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+        <h2>Student Registration</h2>
+
+        <label>Enter Your Name:</label>
+        <input type="text" name="t1">
+
+        <hr>
+
+        <label>Enter Your Mobile Number:</label>
+        <input type="number" name="t2">
+
+        <hr>
+
+        <label>Enter Your Email:</label>
+        <input type="email" name="t3">
+
+        <hr>
+
+        <label>Enter Date:</label>
+        <input type="date" name="t4">
+
+        <hr>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="t6">Male
+        <input type="radio" name="t6">Female
+
+        <hr>
+
+        <label>Select Blood Group:</label>
+        <select>
+            <option>A+</option>
+            <option>B+</option>
+            <option>O+</option>
+            <option>AB+</option>
+            <option>A-</option>
+            <option>B-</option>
+            <option>AB-</option>
+            <option>O-</option>
+        </select>
+
+        <hr>
+
+        <label>Select Department:</label>
+        <select>
+            <option>ENTC</option>
+            <option>EE</option>
+            <option>ME</option>
+            <option>CV</option>
+            <option>IT</option>
+            <option>CM</option>
+        </select>
+
+
+        
+        <hr>
+
+        <label>Course:</label><br>
+        <input type="checkbox">C
+        <input type="checkbox">C++
+        <input type="checkbox">Java
+        <input type="checkbox">HTML
+
+        <hr>
+
+        
+
+        <hr>
+
+        <div class="buttons">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+
+        
+        <p id="msg"></p>
+
+    </form>
+</div>
+
+</body>
+</html>
